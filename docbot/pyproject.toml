@@ -1,0 +1,22 @@
+[project]
+name = "docbot"
+version = "0.2.0"
+description = "Ask questions about a PDF using retrieval-augmented generation (RAG) with page citations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "google-genai>=1.0",
+    "pypdf>=4.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+docbot = "docbot.cli:main"
+
+[tool.setuptools]
+packages = ["docbot"]

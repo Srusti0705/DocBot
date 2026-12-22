@@ -1,0 +1,15 @@
+{
+  "note": "Labelled questions for sample/handbook.pdf. 'page' + 'phrase' say where the answer is; answerable=false means the handbook does not cover it.",
+  "questions": [
+    {"q": "How many days do I have to return a product for a refund?", "page": 1, "phrase": "30 days"},
+    {"q": "How long does it take to receive my refund?", "page": 1, "phrase": "5 to 7 business days"},
+    {"q": "What is not covered by the warranty?", "page": 2, "phrase": "water"},
+    {"q": "When is customer support available?", "page": 2, "phrase": "Monday to Saturday"},
+    {"q": "How much does express shipping cost?", "page": 3, "phrase": "199 rupees"},
+    {"q": "Which orders get free shipping?", "page": 3, "phrase": "999 rupees"},
+    {"q": "How long is my personal data kept?", "page": 3, "phrase": "24 months"},
+    {"q": "Who is the CEO of the company?", "answerable": false},
+    {"q": "Which programming languages does the mobile app support?", "answerable": false},
+    {"q": "What is the weather in Bengaluru today?", "answerable": false}
+  ]
+}
